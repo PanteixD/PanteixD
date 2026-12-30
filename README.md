@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Dylan PANTEIX
 
-Apprenti **Administrateur Réseau**. Passionné par l'informatique, les réseaux et les systèmes.
+Apprenti **Administrateur Réseau**.
 
 ---
 
