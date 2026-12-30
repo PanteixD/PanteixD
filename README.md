@@ -1,7 +1,3 @@
-# 👋 Bonjour, je suis Dylan PANTEIX
-
-Apprenti **Administrateur Réseau**.
-
 ---
 
 <a href="https://github.com/PanteixD/github-readme-stats">
